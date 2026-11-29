@@ -447,3 +447,6 @@ main p a { font-weight: 500; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* more than one product on the home page */
+.feature-card + .feature-card { margin-top: 1.5rem; }

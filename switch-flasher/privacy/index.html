@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy &middot; Switch Flasher</title>
+  <meta name="description" content="Switch Flasher privacy policy. The app talks to devices on your own network and sends nothing to Fixin Studio.">
+  <meta property="og:title" content="Privacy Policy &middot; Switch Flasher">
+  <meta property="og:description" content="Switch Flasher privacy policy. The app talks to devices on your own network and sends nothing to Fixin Studio.">
+  <meta property="og:image" content="https://fixinstudio.com/img/switch-flasher-icon-640.png">
+  <meta property="og:url" content="https://fixinstudio.com/switch-flasher/privacy/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f2e8">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="wordmark" href="/"><img class="nav-mark" src="/img/mark-64.png" alt="">Fixin Studio<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="/studio/">Studio</a>
+        <a href="/batchsmith/">BatchSmith</a>
+        <a href="/switch-flasher/">Switch Flasher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <p class="studio-label"><a href="/switch-flasher/">Switch Flasher</a> &rsaquo; Privacy Policy</p>
+
+    <h1>Privacy<span class="dot">.</span></h1>
+    <p class="lead">Switch Flasher works with devices on your own network. We have no server for it, no analytics, and no way to see your switches, addresses or logs.</p>
+    <hr class="rule">
+
+    <p><em>Effective date: November 28, 2026. Applies to Switch Flasher for iOS, published by Fixin Studio LLC.</em></p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>We do not collect, receive, sell or share your information.</li>
+      <li>No account, no sign-up, no advertising, no tracking, no analytics, no third-party SDKs.</li>
+      <li>The app connects to the Zigbee2MQTT and Raspberry Pi on your network, at addresses you enter or pick.</li>
+      <li>Its settings and logs stay on your device and your Pi.</li>
+    </ul>
+
+    <h2>Your local network</h2>
+    <p>With your permission to use the local network, the app:</p>
+    <ul>
+      <li>looks for your Pi while you are on the Setup screen;</li>
+      <li>checks addresses on your local network for Zigbee2MQTT when you ask it to scan;</li>
+      <li>reads your switch list from Zigbee2MQTT and, when you ask it to bring a switch online, opens pairing and updates and configures that switch;</li>
+      <li>sends flashing requests, mode changes and log entries to your Pi.</li>
+    </ul>
+    <p>These connections are not encrypted unless your own setup provides it, so use the app on a network you trust. Playground mode uses made-up switches.</p>
+
+    <h2>What is stored, and where</h2>
+    <p><b>On your device.</b> The addresses and names of your Zigbee2MQTT instances and Pi, your preferences such as wire colors, the progress of switches being brought online, and a diagnostic log. The log can include switch names, Zigbee addresses, messages about those switches and flashing output. The app removes passwords, codes and tokens it recognizes, and limits the log to about 2 MB.</p>
+    <p><b>In the iOS Keychain.</b> Your Pi pairing code and any Zigbee2MQTT access tokens.</p>
+    <p><b>On your Pi.</b> Flash records and logs, including a copy of the app&rsquo;s diagnostic log, which the app sends automatically when the Pi is reachable. You control the Pi and everything on it.</p>
+
+    <h2>Sharing</h2>
+    <p>Logs and records leave your network only if you share or export them yourself. Read them first: they can identify devices in your home. If you email them to us for help, we use them only to help you.</p>
+
+    <h2>What we collect, and why</h2>
+    <p>The app does not send data to us or to any company working for us, so we collect none of it. The information described above is used only to find your devices, flash and update your switches, remember your settings and help you troubleshoot. If you email us, we receive your email address and whatever you include, and use it only to answer you.</p>
+
+    <h2>Third parties</h2>
+    <p>The app includes no analytics, advertising or other third-party code that receives your data, and we do not share or sell it. The software on your own network, such as Zigbee2MQTT and the service on your Pi, is under your control.</p>
+
+    <h2>Links and Apple</h2>
+    <p>Links in the app to other websites open in your browser and follow those sites&rsquo; privacy policies. If you have chosen to share analytics with app developers in iOS settings, Apple may give us crash and usage reports under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple&rsquo;s Privacy Policy</a>.</p>
+
+    <h2>Keeping and deleting data</h2>
+    <p>Data on your device and Pi is kept until you delete it or the log reaches its size limit, when older entries are removed. We hold no copy. We keep support email only as long as we need it to help you, and you can ask us to delete it by writing to <a href="mailto:hello@fixinstudio.com">hello@fixinstudio.com</a>.</p>
+    <p>Before deleting the app, use <b>Forget</b> to remove the pairing code and clear any Zigbee2MQTT token, because iOS can keep Keychain items after an app is removed. Deleting the app removes its settings and log from your device. To remove data on your Pi, delete the service&rsquo;s data folder or erase its card.</p>
+
+    <h2>Your choices</h2>
+    <p>You can withdraw the local network permission at any time in iOS Settings &rarr; Privacy &amp; Security &rarr; Local Network. Without it the app cannot reach your switches or Pi, though Playground mode still works. You can also delete the app and your data as described above.</p>
+
+    <h2>Children</h2>
+    <p>Switch Flasher involves electrical wiring and is not directed at children. We do not knowingly collect information from children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we&rsquo;ll update the effective date above and post the revised version at this address. Questions or requests: Fixin Studio LLC, <a href="mailto:hello@fixinstudio.com">hello@fixinstudio.com</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="wordmark" href="/"><img class="nav-mark" src="/img/mark-64.png" alt="">Fixin Studio<span class="dot">.</span></a>
+        <p class="foot-copy">&copy; 2026 Fixin Studio LLC &middot; Colorado</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="/batchsmith/">BatchSmith</a></li>
+            <li><a href="/switch-flasher/">Switch Flasher</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/studio/">Studio</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="mailto:hello@fixinstudio.com">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

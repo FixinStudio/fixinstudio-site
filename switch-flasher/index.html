@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Switch Flasher &middot; Fixin Studio</title>
+  <meta name="description" content="Switch Flasher: guide a Raspberry Pi through reflashing Inovelli Blue 2-1 switches from your iPhone or iPad. Coming soon from Fixin Studio.">
+  <meta property="og:title" content="Switch Flasher">
+  <meta property="og:description" content="Switch Flasher: guide a Raspberry Pi through reflashing Inovelli Blue 2-1 switches from your iPhone or iPad. Coming soon from Fixin Studio.">
+  <meta property="og:image" content="https://fixinstudio.com/img/switch-flasher-icon-640.png">
+  <meta property="og:url" content="https://fixinstudio.com/switch-flasher/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f2e8">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="wordmark" href="/"><img class="nav-mark" src="/img/mark-64.png" alt="">Fixin Studio<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="/studio/">Studio</a>
+        <a href="/batchsmith/">BatchSmith</a>
+        <a href="/switch-flasher/" aria-current="page">Switch Flasher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <p class="studio-label"><a href="/">Fixin Studio</a> &rsaquo; iOS App</p>
+
+    <div class="product-hero">
+      <img class="app-icon" src="/img/switch-flasher-icon-320.png" alt="Switch Flasher app icon">
+      <div>
+        <h1>Switch Flasher<span class="dot">.</span></h1>
+        <p class="tagline">Leave the laptop on the desk.</p>
+      </div>
+    </div>
+    <hr class="rule">
+
+    <p class="lead">
+      Reflash the locked bootloader on Inovelli Blue 2-1 switches (VZM31-SN) with a
+      Raspberry Pi, guided from your iPhone or iPad.
+    </p>
+
+    <p>
+      Some of these switches can&rsquo;t take new firmware over the air. Switch Flasher walks you
+      through each one: what to wire, what to check, what the Pi is doing, and how to get the
+      switch back on your Zigbee2MQTT network.
+    </p>
+
+    <h2>What it will do</h2>
+    <ul class="feature-list">
+      <li>Finds your switches in one or more Zigbee2MQTT instances.</li>
+      <li>Shows which Pi pin each wire goes to, read from your own Pi.</li>
+      <li>Asks you to confirm the safety checks before every flash.</li>
+      <li>Reopens pairing, starts the update and reconfigures the switch.</li>
+      <li>Practice and Playground modes, so you can learn it before touching hardware.</li>
+      <li>Keeps a log on your phone and your Pi, and nowhere else.</li>
+    </ul>
+
+    <h2>What you&rsquo;ll need</h2>
+    <ul class="feature-list">
+      <li>A Raspberry Pi running the Switch Flasher service.</li>
+      <li>A harness or probe pins for the switch, and Inovelli&rsquo;s firmware files from Inovelli.</li>
+      <li>Zigbee2MQTT on your home network.</li>
+    </ul>
+
+    <div class="notify-block">
+      <h2>Get notified at launch</h2>
+      <p>Switch Flasher is still being tested. Drop us your email and we&rsquo;ll ping you if it lands in the App Store.</p>
+      <a class="btn" href="mailto:hello@fixinstudio.com?subject=Switch%20Flasher%20launch%20notification">Notify me at launch &rarr;</a>
+    </div>
+
+    <p class="pill"><b>iOS</b> &middot; coming soon</p>
+
+    <p class="safety-note">This work involves mains wiring, and flashing erases the switch. Turn the breaker off and confirm the circuit is dead before touching it, and disconnect the Pi before restoring power. You do this at your own risk, and it may affect your warranty. Switch Flasher is not affiliated with or endorsed by Inovelli. Inovelli and its product names belong to their owner.</p>
+
+    <p style="margin-top:1rem;font-size:0.9rem;"><a href="/switch-flasher/support/">Support</a> &middot; <a href="/switch-flasher/privacy/">Privacy Policy</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="wordmark" href="/"><img class="nav-mark" src="/img/mark-64.png" alt="">Fixin Studio<span class="dot">.</span></a>
+        <p class="foot-copy">&copy; 2026 Fixin Studio LLC &middot; Colorado</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="/batchsmith/">BatchSmith</a></li>
+            <li><a href="/switch-flasher/" aria-current="page">Switch Flasher</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/studio/">Studio</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="mailto:hello@fixinstudio.com">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
